@@ -1,0 +1,21 @@
+.DataTable__virtual-list {
+  overflow: auto !important;
+}
+
+.DataTable__virtual-list::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.DataTable__virtual-list::-webkit-scrollbar-track {
+  background: rgba(148, 163, 184, 0.15);
+}
+
+.DataTable__virtual-list::-webkit-scrollbar-thumb {
+  background: rgba(59, 130, 246, 0.45);
+  border-radius: 9999px;
+}
+
+.DataTable__virtual-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(59, 130, 246, 0.6);
+}
